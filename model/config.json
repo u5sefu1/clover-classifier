@@ -1,0 +1,11 @@
+{
+    "description": "Clover Question Classification Model",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "framework": "LightGBM + SBERT",
+    "files": [
+        "tfidf.pkl",
+        "lightgbm.txt",
+        "label_encoder.pkl",
+        "embedder/"
+    ]
+}

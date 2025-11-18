@@ -1,0 +1,7 @@
+lightgbm
+scikit-learn
+numpy
+scipy
+pandas
+gradio
+sentence_transformers
